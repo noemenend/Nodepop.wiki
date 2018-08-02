@@ -25,3 +25,27 @@
     includeTotal: optional, provides all records in the collection that meet the entry criteria. If no limit is specified, it would return an additional total attribute with the number of total records.
 
 ### Example:
+`http://localhost:3000/api/v1/advertisements?precio=200-&start=2&sort=precio`
+`success	true
+number	2
+result	
+0	
+foto	"http://localhost:3000/images/anuncios/moto.jpeg"
+tags	
+0	"lifestyle"
+1	"motor"
+_id	"5b5abba89bad1d32c4125a61"
+nombre	"Motocicleta Scooter Roja"
+venta	true
+precio	567.45
+__v	0
+1	
+foto	"http://localhost:3000/images/anuncios/van.jpeg"
+tags	
+0	"lifestyle"
+1	"motor"
+_id	"5b5abba89bad1d32c4125a65"
+nombre	"Volkswagen van"
+venta	false
+precio	4500
+__v	0`
