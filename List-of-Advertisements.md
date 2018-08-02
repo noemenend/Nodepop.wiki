@@ -1,10 +1,12 @@
 
 
 ### List of Advertisements
-    Result: List of advertisements paginated which match the filter criteria
+    Result: List of advertisements paginated that meet the filter criteria specificated in the request.
 
-**URL** :/api/v1/anuncios
-**Method **: GET
+**URL** : /api/v1/anuncios
+
+**Method**: GET
+
 **Parameters**:
 
     start: optional, 0 by default
@@ -22,4 +24,4 @@
     tag: optional, tag=mobile returns all adverts that contain this tag.
     includeTotal: optional, provides all records in the collection that meet the entry criteria. If no limit is specified, it would return an additional total attribute with the number of total records.
 
-####Ejemplo
+### Example:
