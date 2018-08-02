@@ -4,7 +4,7 @@ This API provides services to an app for selling second-hand items, called Nodep
 ***
 
 # Actual version
-0.0.1 Estable
+0.0.1 
 
 ## Features
 * The API allows both search ads and filters by several criteria.
@@ -12,3 +12,8 @@ This API provides services to an app for selling second-hand items, called Nodep
 * The API allow list available advertisement tags. 
 
 
+***
+
+# API Services
+
+* 
