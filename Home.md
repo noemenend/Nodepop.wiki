@@ -18,3 +18,4 @@ This API provides services to an app for selling second-hand items, called Nodep
 # API Services
 
 * [List of advertisements (paginated, with search filters)](https://github.com/noemenend/Nodepop/wiki/List-of-Advertisements)
+* [List of existing advertisement tags](https://github.com/noemenend/Nodepop/wiki/List-of-existing-tags)
