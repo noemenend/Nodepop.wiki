@@ -8,9 +8,51 @@ The API allow create new adverts with these parameters:
 * foto: String (required)
 * tags: tag that belongs to one of these categories ['Lifestyle', 'work', 'mobile', 'motor'] - required.
 
-If one of these tags is missed on the request or contains an incorrect value the API will return an error in **JSON** format and the advert will not be created. If all was ok, the API return the advertisement created in **JSON** format
+If one of these tags is missed on the request or contains an incorrect value the API will return an error in **HTML** format and the advert will not be created. If all was ok, the API return the advertisement created in **JSON** format
 
-#### Example of creating an advert with Postman tool:
+**URL** : /api/v1/advertisements/
+
+**Method**: POST
+
+#### Successfully response:
+```JSON
+{
+    "success": true,
+    "result": {
+        "foto": "cd-437725_640.jpg",
+        "tags": [
+            "work"
+        ],
+        "_id": "5b66239b4fa9cc3f9892b841",
+        "nombre": "cd-rom pack 9",
+        "venta": true,
+        "precio": 9.8,
+        "__v": 0
+    }
+}
+```
+
+#### Unsuccessfully response:
+```HTML
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Error</title>
+    </head>
+    <body>
+        <pre>ValidationError: Advertisement validation failed: nombre: Path `nombre` is required.
+            <br> &nbsp; &nbsp;at new ValidationError (C:\Personal\KEEPCODING\BOOTCAMP - WEB\03-Fundamentos Node\Practica\nodepop\node_modules\mongoose\lib\error\validation.js:27:11)
+            <br> &nbsp; &nbsp;at model.Document.invalidate (C:\Personal\KEEPCODING\BOOTCAMP - WEB\03-Fundamentos Node\Practica\nodepop\node_modules\mongoose\lib\document.js:1876:32)
+            <br> &nbsp; &nbsp;at p.doValidate.skipSchemaValidators (C:\Personal\KEEPCODING\BOOTCAMP - WEB\03-Fundamentos Node\Practica\nodepop\node_modules\mongoose\lib\document.js:1744:17)
+            <br> &nbsp; &nbsp;at C:\Personal\KEEPCODING\BOOTCAMP - WEB\03-Fundamentos Node\Practica\nodepop\node_modules\mongoose\lib\schematype.js:808:9
+            <br> &nbsp; &nbsp;at _combinedTickCallback (internal/process/next_tick.js:131:7)
+            <br> &nbsp; &nbsp;at process._tickCallback (internal/process/next_tick.js:180:9)
+        </pre>
+    </body>
+</html>
+```
+
 
 
 
