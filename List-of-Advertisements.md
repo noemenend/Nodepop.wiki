@@ -3,7 +3,7 @@
 ### List of Advertisements
     Result: List of advertisements paginated that meet the filter criteria specificated in the request.
 
-**URL** : /api/v1/anuncios
+**URL** : /api/v1/advertisements
 
 **Method**: GET
 
@@ -45,4 +45,30 @@
 "venta":false,
 "precio":4500,
 "__v":0}]}
+```
+
+### Validation errors
+If one of these parameters don't meet with the type of the value expected by the API, it will return an array of validation error message in JSON format. These are the parameters evaluated:
+1. **venta**: If the value is not a boolean (true/false), returns the following error message:**venta is not a boolean value**.
+2. **start**: If the value is not an integer, returns the following error message:**start is not an int value**
+3. **limit**: If the value is not an integer, returns the following error message:**limit is not an int value**
+
+#### Example:
+
+`http://localhost:3000/api/v1/advertisements?start=ccc&limit=ttt&venta=23`
+
+```JSON
+{"errors":[
+{"location":"query",
+"param":"venta",
+"value":"23",
+"msg":"venta is not a boolean value"},
+{"location":"query",
+"param":"start",
+"value":"ccc",
+"msg":"start is not an int value"},
+{"location":"query",
+"param":"limit",
+"value":"ttt",
+"msg":"limit is not an int value"}]}
 ```
