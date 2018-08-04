@@ -48,7 +48,7 @@
 ```
 
 ### Validation errors
-If one of these parameters don't meet with the type of the value expected by the API, it will return an array of validation error message in JSON format. These are the parameters evaluated:
+If one of these parameters specificated bellow, don't meet with the type of the value expected by the API, it will return an array of validation error messages in JSON format. 
 1. **venta**: If the value is not a boolean (true/false), returns the following error message:**venta is not a boolean value**.
 2. **start**: If the value is not an integer, returns the following error message:**start is not an int value**
 3. **limit**: If the value is not an integer, returns the following error message:**limit is not an int value**
