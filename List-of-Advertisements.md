@@ -22,7 +22,6 @@
     nombre: filter by ads name , optional. The api will return all adverts from the collection which name starts by  
             the value of the parameter.
     tag: optional, tag=mobile returns all adverts that contain this tag.
-    includeTotal: optional, provides all records in the collection that meet the entry criteria. If no limit is specified, it would return an additional total attribute with the number of total records.
 
 ### Example:
 `http://localhost:3000/api/v1/advertisements?precio=200-&start=2&sort=precio`
