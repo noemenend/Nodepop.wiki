@@ -7,10 +7,10 @@ This API provides services to an app for selling second-hand items, called Nodep
 0.0.1 
 
 ## Features
-* The API allows both search ads and filters by several criteria.
+* The API allows both search ads and filter by several criteria.
 * The API allows save new advertisements
 * The API allow list available advertisement tags. 
-* The API indexes the advertisements by ascending name and descending price by increase the performance in case of has a higher number of requests
+* The API indexes the advertisements by ascending name and descending price for increase the performance in case of has a higher number of requests
 
 
 ***
