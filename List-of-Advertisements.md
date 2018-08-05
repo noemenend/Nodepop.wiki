@@ -52,6 +52,7 @@ If one of these parameters specificated bellow, don't meet with the type of the 
 1. **venta**: If the value is not a boolean (true/false), returns the following error message:**venta is not a boolean value**.
 2. **start**: If the value is not an integer, returns the following error message:**start is not an int value**
 3. **limit**: If the value is not an integer, returns the following error message:**limit is not an int value**
+4. **tag**: If the value does not belong to the following values ['lifestyle','motor','work','mobile], returns the following error message: **The tag parameter must belongs to [mobile,motor,lifestyle,work]**
 
 #### Example:
 
