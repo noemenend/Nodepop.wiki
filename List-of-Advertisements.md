@@ -1,6 +1,9 @@
 [Home](https://github.com/noemenend/Nodepop/wiki)
 
 ### List of Advertisements
+
+We must bear in mind that for this it is necessary to pass a token data by query to confirm the authentication, otherwise the api will not give us access to anything.
+
     Result: List of advertisements paginated that meet the filter criteria specificated in the request.
 
 **URL** : /api/v1/advertisements
