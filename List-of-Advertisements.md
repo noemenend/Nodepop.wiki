@@ -6,7 +6,7 @@ We must bear in mind that for this it is necessary to pass a token data by query
 
     Result: List of advertisements paginated that meet the filter criteria specificated in the request.
 
-**URL** : /api/v1/advertisements
+**URL** : /api/v1/advertisements?token=xxxxxxxxxx where xxxxxxx= token generated throught the authenticate method.
 
 **Method**: GET
 
