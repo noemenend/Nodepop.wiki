@@ -11,7 +11,7 @@ We must bear in mind that for this it is necessary to pass a token data by query
 
 If one of these tags is missed on the request or contains an incorrect value the API will return an error in **HTML** format and the advert will not be created. If all was ok, the API return the advertisement created in **JSON** format
 
-**URL** : /api/v1/advertisements/
+**URL** : /api/v1/advertisements/?token=xxxxxxxxx where xxxxxxx: token generated throught the authentication method.
 
 **Method**: POST
 
