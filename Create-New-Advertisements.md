@@ -1,11 +1,12 @@
 [Home](https://github.com/noemenend/Nodepop/wiki)
 
 ### Create New Advertisement
-The API allow create new adverts with these parameters:
+We must bear in mind that for this it is necessary to pass a token data by query to confirm the authentication, otherwise the api will not give us access to anything.The API allow create new adverts with these parameters:
+
 * nombre: String (required)
 * venta : Boolean (required)
 * precio : Numeric (required)
-* foto: String (required)
+* foto: File (required). The image will be stored in /public/images
 * tags: tag that belongs to one of these categories ['Lifestyle', 'work', 'mobile', 'motor'] - required.
 
 If one of these tags is missed on the request or contains an incorrect value the API will return an error in **HTML** format and the advert will not be created. If all was ok, the API return the advertisement created in **JSON** format
@@ -53,7 +54,15 @@ If one of these tags is missed on the request or contains an incorrect value the
 </html>
 ```
 
+Moreover, the post method of the api will call a microservice that will generate the thumbnail of the image on the rute /public/images with the name of the original file ended with _small.
 
+To run the microservice you must execute the following sentence
+```
+$ npm run createThumb
+
+```
+
+***If the microservice was not running the different requests made will be processed once the microservice was started.***
 
 
 
