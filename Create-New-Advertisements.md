@@ -4,7 +4,7 @@
 The API allow create new adverts with these parameters:
 * nombre: String (required)
 * venta : Boolean (required)
-* price : Numeric (required)
+* precio : Numeric (required)
 * foto: String (required)
 * tags: tag that belongs to one of these categories ['Lifestyle', 'work', 'mobile', 'motor'] - required.
 
